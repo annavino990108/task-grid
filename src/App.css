@@ -4,3 +4,16 @@ body,
     height: 100%;
     margin: 0;
 }
+section {
+    width: 700px;
+    height: 400px;
+    display: grid;
+}
+.grid-container {
+    gap: 20px;
+    grid-template-rows: 1fr 200px 1fr;
+    grid-template-columns: repeat(2, 1fr);
+}
+div {
+    background-color: #daa520;
+}
